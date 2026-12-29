@@ -1,8 +1,10 @@
-## I lead products. I still build them.
+## How do we build products and teams in the age of AI?
 
-I’m Giray Batıtürk, AI Product Lead for Pera, the World Health Organization’s AI workspace. I co-founded [Bi’Klinik](https://biklinik.co/), where I still help shape product strategy.
+I’m Giray Batıtürk, AI Product Lead for Pera, the World Health Organization’s AI workspace. As a consultant to WHO, I co-lead product planning. I started in UX design, and I still learn the most by watching people use a prototype.
 
-I started a design studio in college. I still write code for the same reason I sketch interfaces: watching someone use a working prototype can change my mind about what to build.
+I co-founded Manta Teknoloji. We funded [Bi’Klinik](https://biklinik.co/) ourselves, so every product decision came with a question. Would a clinic actually pay for this?
+
+As AI makes software easier to build, I care more about knowing what to build, who needs it and how to sell it. On a team, I set the direction and give people room to decide how to get there.
 
 ### A few decisions behind my work
 
