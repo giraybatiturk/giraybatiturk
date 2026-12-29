@@ -1,4 +1,4 @@
-## How do we build products and lead teams where humans and AI agents work together?
+## I build products and lead teams where humans and AI agents work together.
 
 I’m Giray Batıtürk, AI Product Lead for Pera, the World Health Organization’s AI workspace. As a consultant to WHO, I co-lead product planning.
 
