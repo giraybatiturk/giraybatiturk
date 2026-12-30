@@ -2,9 +2,9 @@
 
 I’m Giray Batıtürk, AI Product Lead for Pera, the World Health Organization’s AI workspace. As a consultant to WHO, I co-lead product planning.
 
-Over the past 12+ years, I’ve led teams, built products and co-founded a software company. My background in UX still shapes how I make product decisions.
+Over the past 12+ years, I’ve led teams, built products and co-founded Bi’Klinik with Eren Berk Beriç. My background in UX still shapes how I make product decisions.
 
-I co-founded Manta Teknoloji, a bootstrapped software company building AI-powered products for healthcare, beauty and real estate. I help shape product strategy and commercial growth. Our team includes AI agents that contribute to development, design reviews, testing and marketing. My co-founder and I decide what to build, what good looks like and what goes to market.
+In 2023, I joined Manta Teknoloji as Partner & Product Strategist. Manta is a bootstrapped software company building AI-powered products for healthcare, beauty and real estate. I help shape product strategy and commercial growth. Our team includes AI agents that contribute to development, design reviews, testing and marketing. Eren and I decide what to build, what good looks like and what goes to market.
 
 As AI makes software easier to build, I care more about knowing what to build, who needs it and how to sell it. On a team, I set the direction and give people room to decide how to get there.
 
