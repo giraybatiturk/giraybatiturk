@@ -1,6 +1,6 @@
 ## I build products and lead teams where humans and AI agents work together.
 
-I’m Giray Batıtürk, AI Product Lead at the World Health Organization. I co-lead product planning for its internal AI workspace.
+I’m Giray BATITURK, AI Product Lead at the World Health Organization. I co-lead product planning for its internal AI workspace.
 
 Over the past 12+ years, I’ve led teams, built products and co-founded Bi’Klinik with Eren Berk Beriç. My background in UX still shapes how I make product decisions.
 
